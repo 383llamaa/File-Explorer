@@ -1,0 +1,23 @@
+[package]
+name = "lumen-file-explorer"
+version = "0.3.0"
+edition = "2021"
+description = "A native Windows file manager built with Win32 controls"
+license = "MIT"
+build = "build.rs"
+
+[dependencies]
+crossbeam-channel = "0.5"
+walkdir = "2.5"
+anyhow = "1.0"
+trash = "5.2"
+windows-sys = { version = "0.61", features = [
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_System_LibraryLoader",
+  "Win32_UI_Controls",
+  "Win32_UI_WindowsAndMessaging"
+] }
+
+[build-dependencies]
+winres = "0.1"
